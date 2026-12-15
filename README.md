@@ -4,6 +4,11 @@ Auto-fill job applications and answer screening questions from your resume — w
 **Claude as the brain** and **a human-approval gate** so nothing is ever submitted
 without your tick.
 
+> **Polyglot:** the backend **control plane** (job queue, FSM, leasing, auth guard,
+> vault, phone gate) also has a Go implementation in [`go/`](go/) that reads the same
+> SQLite store, while the Python **data plane** (Playwright + Claude + Gmail) drives
+> the browser. See [`go/README.md`](go/README.md).
+
 ## How it works
 
 ```
