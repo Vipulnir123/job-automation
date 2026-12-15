@@ -1,0 +1,41 @@
+# Secrets — NEVER commit these
+.env
+config/settings.yaml
+profile/profile.yaml
+profile/resume.*
+!profile/resume.example.md
+
+# Google OAuth
+credentials.json
+token.json
+*.pickle
+
+# Browser session state (contains logged-in cookies)
+.auth/
+state.json
+
+# Runtime output
+logs/
+applications/*
+!applications/.gitkeep
+screenshots/
+
+# Databases — contain real application data, emails, auth attempts
+*.db
+*.db-shm
+*.db-wal
+jobs.db*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+vault.enc
+vault.enc.tmp

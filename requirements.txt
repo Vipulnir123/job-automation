@@ -1,0 +1,21 @@
+# Core
+anthropic>=0.49.0          # Claude API — the "brain"
+playwright>=1.49.0         # Browser automation (does the mechanical steps)
+pyyaml>=6.0               # Config + profile files
+python-dotenv>=1.0.0      # Load secrets from .env
+
+# Gmail OTP reading
+google-api-python-client>=2.150.0
+google-auth-httplib2>=0.2.0
+google-auth-oauthlib>=1.2.0
+
+# Phone dashboard + always-on service (Stage 1+)
+fastapi>=0.115.0         # LAN web dashboard API
+uvicorn[standard]>=0.30.0  # ASGI server
+jinja2>=3.1.0            # Server-rendered mobile-first templates
+python-multipart>=0.0.9  # Form POSTs from the phone
+sse-starlette>=2.1.0     # Live status push (Server-Sent Events)
+httpx>=0.27.0            # ntfy phone push + Starlette TestClient
+
+# Nice-to-haves
+rich>=13.0.0             # Pretty CLI review tables / prompts

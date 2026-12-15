@@ -1,0 +1,72 @@
+# Copy to profile/profile.yaml and fill in YOUR details.
+# This is the structured data Claude uses to fill forms and answer questions.
+# The free-text resume (profile/resume.md) is used for richer, open-ended answers.
+
+personal:
+  first_name: Vipul
+  last_name: Nirmalkar
+  full_name: Vipul Nirmalkar
+  email: you@example.com        # HARD RULE: personal email only
+  phone: "+91-"                          # your mobile
+  city: Bengaluru
+  state: Karnataka
+  country: India
+  postal_code: ""
+  linkedin: https://www.linkedin.com/in/
+  github: ""
+  portfolio: ""
+
+work_authorization:
+  # Used for the common "are you authorized to work in X?" questions.
+  authorized_in:
+    - India
+  requires_sponsorship: false
+  # Leave visa blank if not applicable; AI will flag sponsorship questions for you anyway.
+  visa_status: ""
+
+preferences:
+  # These feed salary/notice/relocation answers — but these topics are set to
+  # ALWAYS ask you in settings.yaml, so treat these as defaults you confirm.
+  current_ctc: ""
+  expected_ctc: ""
+  notice_period: "60 days"
+  earliest_start_date: ""
+  open_to_relocation: true
+  preferred_locations:
+    - Bengaluru
+    - Remote
+  willing_to_travel: true
+  job_types:
+    - Full-time
+
+experience:
+  total_years: ""
+  current_title: ""
+  current_company: Rapido
+  # Short bullet highlights the AI can draw on for "why are you a fit" questions.
+  highlights:
+    - ""
+
+education:
+  - degree: ""
+    field: ""
+    institution: ""
+    graduation_year: ""
+
+# Canned answers for very common open questions. The AI will adapt these to the
+# exact wording of each form; leave blank to let it answer from the resume.
+canned_answers:
+  why_this_company: ""
+  why_this_role: ""
+  greatest_strength: ""
+  cover_letter_default: ""
+
+# Files to upload when a form asks for them. Put the real files here.
+documents:
+  resume_pdf: profile/resume.pdf
+  cover_letter_pdf: ""
+
+# Equal-opportunity / demographic questions: your default stance.
+# "decline" => AI will pick "Prefer not to say" and still flag for your review.
+eeo:
+  default: decline

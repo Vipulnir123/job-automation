@@ -1,0 +1,11 @@
+# Development / test dependencies.
+#
+# Install with:  pip install -r requirements-dev.txt
+# Then install the Chromium browser Playwright drives (one-time, large download):
+#     python -m playwright install chromium
+#
+# The test suite also needs the project's runtime deps (see requirements.txt),
+# notably: playwright, anthropic, and the google-api client libraries, since the
+# tests import modules under src/ that import those packages at module load.
+
+pytest

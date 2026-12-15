@@ -1,0 +1,62 @@
+# Copy to config/settings.yaml and adjust.
+# This file holds NON-secret settings. Secrets live in .env.
+
+# The Claude "brain" that answers questions / maps form fields.
+#
+# backend:
+#   auto -> use the Anthropic API if ANTHROPIC_API_KEY is set, else the claude CLI
+#   api  -> Anthropic API (needs an API key; billed per token)
+#   cli  -> the `claude` CLI, covered by a Claude Pro/Max subscription
+#           (NO api key, NO per-token bill — uses your subscription limits).
+#           Just have the `claude` CLI installed and logged in.
+brain:
+  backend: auto
+  # Used by the API backend:
+  model: claude-opus-5-5     # claude-opus-5-5 | claude-sonnet-5-5 | claude-haiku-5-5
+  effort: medium             # low | medium | high | xhigh | max
+  # Used by the CLI (Max subscription) backend — alias or full id:
+  cli_model: sonnet          # sonnet | opus | haiku
+
+# How the human-approval gate behaves.
+review:
+  # Always pause and show you the filled form before submitting.
+  require_approval_before_submit: true
+  # Fields the AI is less sure about than this get flagged for your review.
+  confidence_threshold: 0.75
+  # These question-topics ALWAYS need your tick, even if AI is confident.
+  always_ask_topics:
+    - salary
+    - compensation
+    - notice period
+    - current ctc
+    - expected ctc
+    - visa
+    - sponsorship
+    - relocation
+    - security clearance
+    - start date
+    - references
+    - disability          # EEO / demographic — you decide
+    - gender
+    - race
+    - veteran
+
+# Browser behaviour.
+browser:
+  headless: false         # false = you can watch it (REQUIRED for bot-protected sites)
+  slow_mo_ms: 150         # small delay between actions (looks human, easier to watch)
+  timeout_ms: 30000
+  # Persistent real Chrome profile. This is what gets past bot checks
+  # (Cloudflare "verify you are human") that block throwaway headless browsers:
+  # you solve the check / log in once in the visible window, and the profile
+  # keeps the cookies for next time. Keep persistent: true for Workday/LinkedIn/etc.
+  persistent: true
+  user_data_dir: .auth/chrome-profile
+  # (storage_state is only used when persistent: false)
+  storage_state: .auth/state.json
+
+# Where to save a record of every application (what was filled, when).
+output:
+  applications_dir: applications
+  screenshots: true
+  screenshots_dir: screenshots
