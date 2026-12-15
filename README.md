@@ -88,6 +88,21 @@ job platform or a new question type can be added without touching the others.
 FastAPI + SSE (phone dashboard) · SQLite (job store) · Gmail API (OTP) ·
 pytest (**491 tests**).
 
+### Diagrams
+
+High-level design — one browser on your home network, a SQLite job queue + FSM,
+and a phone approval gate:
+
+![High-level design](docs/system-hld.svg)
+
+The login / password-reset / account-create flow — the code handles passwords
+(the AI never sees them) and you approve anything risky from your phone:
+
+![Auth and login flow](docs/stage4b-auth-flow.svg)
+
+> The editable source `.excalidraw` files live in [`docs/`](docs/) — open them at
+> [excalidraw.com](https://excalidraw.com) to tweak and re-export.
+
 ## Setup
 
 ```bash

@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-677 -94 2458 1381" width="2458" height="1381" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+<rect x="-677" y="-94" width="2458" height="1381" fill="#ffffff"/>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L8,3 L0,6" fill="none" stroke="#1e1e1e" stroke-width="1.3"/></marker></defs>
+<rect x="440.0" y="20.0" width="300.0" height="55.0" rx="10" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="2" opacity="1.00"/>
+<rect x="440.0" y="115.0" width="300.0" height="70.0" rx="10" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="2" opacity="1.00"/>
+<rect x="440.0" y="230.0" width="300.0" height="70.0" rx="10" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="2" opacity="1.00"/>
+<rect x="440.0" y="345.0" width="300.0" height="60.0" rx="10" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="2" opacity="1.00"/>
+<rect x="425.0" y="455.0" width="330.0" height="80.0" rx="10" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="2" opacity="1.00"/>
+<rect x="455.0" y="590.0" width="270.0" height="55.0" rx="10" fill="#e9ecef" stroke="#1e1e1e" stroke-width="2" opacity="1.00"/>
+<rect x="835.0" y="230.0" width="250.0" height="110.0" rx="10" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="2" opacity="1.00"/>
+<rect x="30.0" y="710.0" width="230.0" height="70.0" rx="10" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="2" opacity="1.00"/>
+<rect x="300.0" y="710.0" width="230.0" height="70.0" rx="10" fill="#d0bfff" stroke="#1e1e1e" stroke-width="2" opacity="1.00"/>
+<rect x="575.0" y="710.0" width="230.0" height="70.0" rx="10" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="2" opacity="1.00"/>
+<rect x="845.0" y="710.0" width="230.0" height="70.0" rx="10" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="2" opacity="1.00"/>
+<rect x="30.0" y="830.0" width="230.0" height="95.0" rx="10" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="2" opacity="1.00"/>
+<rect x="300.0" y="830.0" width="230.0" height="80.0" rx="10" fill="#d0bfff" stroke="#1e1e1e" stroke-width="2" opacity="1.00"/>
+<rect x="575.0" y="830.0" width="230.0" height="60.0" rx="10" fill="#ffec99" stroke="#1e1e1e" stroke-width="2" opacity="1.00"/>
+<rect x="575.0" y="915.0" width="230.0" height="95.0" rx="10" fill="#d0bfff" stroke="#1e1e1e" stroke-width="2" opacity="1.00"/>
+<rect x="575.0" y="1040.0" width="230.0" height="50.0" rx="10" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="2" opacity="1.00"/>
+<rect x="845.0" y="830.0" width="230.0" height="60.0" rx="10" fill="#ffec99" stroke="#1e1e1e" stroke-width="2" opacity="1.00"/>
+<rect x="845.0" y="915.0" width="230.0" height="95.0" rx="10" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="2" opacity="1.00"/>
+<rect x="30.0" y="1130.0" width="1045.0" height="95.0" rx="10" fill="#fff9db" stroke="#1e1e1e" stroke-width="2" opacity="1.00"/>
+<rect x="30.0" y="1245.0" width="18.0" height="18.0" rx="10" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="2" opacity="1.00"/>
+<rect x="200.0" y="1245.0" width="18.0" height="18.0" rx="10" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="2" opacity="1.00"/>
+<rect x="370.0" y="1245.0" width="18.0" height="18.0" rx="10" fill="#ffec99" stroke="#1e1e1e" stroke-width="2" opacity="1.00"/>
+<rect x="570.0" y="1245.0" width="18.0" height="18.0" rx="10" fill="#d0bfff" stroke="#1e1e1e" stroke-width="2" opacity="1.00"/>
+<rect x="740.0" y="1245.0" width="18.0" height="18.0" rx="10" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="2" opacity="1.00"/>
+<rect x="880.0" y="1245.0" width="18.0" height="18.0" rx="10" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="2" opacity="1.00"/>
+<polyline points="590.0,75.0 590.0,115.0" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" opacity="1.00"/>
+<polyline points="590.0,185.0 590.0,230.0" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" opacity="1.00"/>
+<polyline points="685.9,185.0 835.0,239.4" fill="none" stroke="#c92a2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" opacity="1.00"/>
+<polyline points="590.0,300.0 590.0,345.0" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" opacity="1.00"/>
+<polyline points="590.0,405.0 590.0,455.0" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" opacity="1.00"/>
+<polyline points="713.3,345.0 835.0,315.4" fill="none" stroke="#c92a2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" opacity="1.00"/>
+<polyline points="590.0,535.0 590.0,590.0" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" opacity="1.00"/>
+<polyline points="494.0,645.0 260.0,712.1" fill="none" stroke="#2f9e44" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" opacity="1.00"/>
+<polyline points="552.3,645.0 463.0,710.0" fill="none" stroke="#6741d9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" opacity="1.00"/>
+<polyline points="611.6,645.0 662.5,710.0" fill="none" stroke="#c92a2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" opacity="1.00"/>
+<polyline points="669.8,645.0 858.4,710.0" fill="none" stroke="#c92a2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" opacity="1.00"/>
+<polyline points="145.0,780.0 145.0,830.0" fill="none" stroke="#2f9e44" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" opacity="1.00"/>
+<polyline points="415.0,780.0 415.0,830.0" fill="none" stroke="#6741d9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" opacity="1.00"/>
+<polyline points="452.3,830.0 908.8,340.0" fill="none" stroke="#c92a2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" opacity="1.00"/>
+<polyline points="690.0,780.0 690.0,830.0" fill="none" stroke="#c92a2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" opacity="1.00"/>
+<polyline points="704.1,830.0 934.2,340.0" fill="none" stroke="#c92a2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" opacity="1.00"/>
+<polyline points="690.0,890.0 690.0,915.0" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" opacity="1.00"/>
+<polyline points="690.0,1010.0 690.0,1040.0" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" opacity="1.00"/>
+<polyline points="684.4,1040.0 596.1,645.0" fill="none" stroke="#868e96" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" opacity="1.00"/>
+<polyline points="960.0,780.0 960.0,830.0" fill="none" stroke="#c92a2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" opacity="1.00"/>
+<polyline points="960.0,830.0 960.0,340.0" fill="none" stroke="#c92a2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" opacity="1.00"/>
+<polyline points="960.0,890.0 960.0,915.0" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" opacity="1.00"/>
+<polyline points="909.1,915.0 619.5,645.0" fill="none" stroke="#868e96" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" opacity="1.00"/>
+<text x="360.0" y="-46.0" font-size="24" fill="#1e1e1e" text-anchor="start" opacity="1.00" style="white-space:pre">Stage 4b — Auto-login, Password-reset &amp; Account-create flow</text>
+<text x="360.0" y="-23.0" font-size="13" fill="#555" text-anchor="start" opacity="1.00" style="white-space:pre">What the bot does at a LOGIN / PASSWORD wall.  Code types passwords — the AI never sees them.  Nothing submits without your phone tap.</text>
+<text x="590.0" y="53.1" font-size="15" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">(1)  LOGIN / PASSWORD wall detected</text>
+<text x="590.0" y="136.9" font-size="15" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">(2)  GUARDS</text>
+<text x="590.0" y="155.6" font-size="15" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">official site? kill-switch OFF?</text>
+<text x="590.0" y="174.4" font-size="15" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">under attempt caps?</text>
+<text x="590.0" y="261.2" font-size="15" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">(3)  Pick login from .env</text>
+<text x="590.0" y="280.0" font-size="15" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">site-specific  -&gt;  else EMAIL_for_ALL</text>
+<text x="590.0" y="380.6" font-size="15" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">(4)  Captcha or SSO-only page?</text>
+<text x="590.0" y="481.9" font-size="15" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">(5)  TRY LOGIN</text>
+<text x="590.0" y="500.6" font-size="15" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">code types email + password</text>
+<text x="590.0" y="519.4" font-size="15" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">(AI never sees the password)</text>
+<text x="590.0" y="623.1" font-size="15" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">(6)  What happened?</text>
+<text x="960.0" y="262.5" font-size="15" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">YOU  (phone)</text>
+<text x="960.0" y="281.2" font-size="15" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">bot parks here &amp; pushes you.</text>
+<text x="960.0" y="300.0" font-size="15" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">You solve captcha / finish</text>
+<text x="960.0" y="318.8" font-size="15" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">sign-in, tap DONE -&gt; bot resumes.</text>
+<text x="145.0" y="731.9" font-size="15" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">SUCCESS</text>
+<text x="145.0" y="750.6" font-size="15" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">login confirmed</text>
+<text x="145.0" y="769.4" font-size="15" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">(real check, not a guess)</text>
+<text x="415.0" y="750.6" font-size="15" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">2FA / OTP asked</text>
+<text x="690.0" y="750.6" font-size="15" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">WRONG PASSWORD</text>
+<text x="960.0" y="750.6" font-size="15" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">NO ACCOUNT</text>
+<text x="145.0" y="864.4" font-size="15" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">fill the APP form</text>
+<text x="145.0" y="883.1" font-size="15" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">-&gt;  YOUR phone review</text>
+<text x="145.0" y="901.9" font-size="15" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">-&gt;  submit (only after you approve)</text>
+<text x="415.0" y="866.2" font-size="15" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">read the code from Gmail</text>
+<text x="415.0" y="885.0" font-size="15" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">-&gt;  type it  -&gt;  re-check login</text>
+<text x="690.0" y="865.6" font-size="15" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">(phone) APPROVE reset?</text>
+<text x="690.0" y="949.4" font-size="15" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">forgot-password  -&gt;  open the</text>
+<text x="690.0" y="968.1" font-size="15" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">Gmail reset link  -&gt;  set a NEW</text>
+<text x="690.0" y="986.9" font-size="15" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">password (saved in the vault)</text>
+<text x="690.0" y="1070.6" font-size="15" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">retry login with new password</text>
+<text x="960.0" y="865.6" font-size="15" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">(phone) APPROVE create?</text>
+<text x="960.0" y="949.4" font-size="15" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">create account (code sets</text>
+<text x="960.0" y="968.1" font-size="15" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">password)  -&gt;  verify email via</text>
+<text x="960.0" y="986.9" font-size="15" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">Gmail  -&gt;  log in</text>
+<text x="594.0" y="201.5" font-size="12" fill="#1e1e1e" text-anchor="start" opacity="1.00" style="white-space:pre">ok</text>
+<text x="764.5" y="206.2" font-size="12" fill="#c92a2a" text-anchor="start" opacity="1.00" style="white-space:pre">not allowed</text>
+<text x="594.0" y="424.0" font-size="12" fill="#1e1e1e" text-anchor="start" opacity="1.00" style="white-space:pre">clean</text>
+<text x="778.2" y="324.2" font-size="12" fill="#c92a2a" text-anchor="start" opacity="1.00" style="white-space:pre">captcha/SSO</text>
+<text x="684.5" y="579.0" font-size="12" fill="#c92a2a" text-anchor="start" opacity="1.00" style="white-space:pre">no code -&gt; you</text>
+<text x="823.1" y="579.0" font-size="12" fill="#c92a2a" text-anchor="start" opacity="1.00" style="white-space:pre">declined</text>
+<text x="644.3" y="836.5" font-size="12" fill="#868e96" text-anchor="start" opacity="1.00" style="white-space:pre">re-check</text>
+<text x="964.0" y="579.0" font-size="12" fill="#c92a2a" text-anchor="start" opacity="1.00" style="white-space:pre">declined</text>
+<text x="768.3" y="774.0" font-size="12" fill="#868e96" text-anchor="start" opacity="1.00" style="white-space:pre">re-check</text>
+<text x="552.5" y="1174.2" font-size="13" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">SAFETY RAILS  (baked in):   login max 2 tries/site  .  reset once/site  .  create once/site  .  EMAIL_for_ALL (shared) = LOGIN ONLY, never reset/create   |   AI never sees/types/generates a password - only code does  .  new passwords live only in the encrypted vault (seen once via  run.py vault show SITE)  .</text>
+<text x="552.5" y="1190.5" font-size="13" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">passwords never go to logs / screenshots / the dashboard / records   |   nothing is SUBMITTED to a company without your phone approval  .  stuck anywhere  -&gt;  park to your phone.   Reset/Create need Gmail set up (credentials.json); without it they cleanly fall back to YOU.</text>
+<text x="39.0" y="1259.6" font-size="15" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre"></text>
+<text x="54.0" y="1258.0" font-size="12" fill="#1e1e1e" text-anchor="start" opacity="1.00" style="white-space:pre">bot step</text>
+<text x="209.0" y="1259.6" font-size="15" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre"></text>
+<text x="224.0" y="1258.0" font-size="12" fill="#1e1e1e" text-anchor="start" opacity="1.00" style="white-space:pre">login attempt</text>
+<text x="379.0" y="1259.6" font-size="15" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre"></text>
+<text x="394.0" y="1258.0" font-size="12" fill="#1e1e1e" text-anchor="start" opacity="1.00" style="white-space:pre">your phone approval</text>
+<text x="579.0" y="1259.6" font-size="15" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre"></text>
+<text x="594.0" y="1258.0" font-size="12" fill="#1e1e1e" text-anchor="start" opacity="1.00" style="white-space:pre">Gmail / vault</text>
+<text x="749.0" y="1259.6" font-size="15" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre"></text>
+<text x="764.0" y="1258.0" font-size="12" fill="#1e1e1e" text-anchor="start" opacity="1.00" style="white-space:pre">success</text>
+<text x="889.0" y="1259.6" font-size="15" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre"></text>
+<text x="904.0" y="1258.0" font-size="12" fill="#1e1e1e" text-anchor="start" opacity="1.00" style="white-space:pre">park -&gt; you</text>
+</svg>

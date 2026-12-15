@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="36 -64 1168 1008" width="1168" height="1008" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+<rect x="36" y="-64" width="1168" height="1008" fill="#ffffff"/>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L8,3 L0,6" fill="none" stroke="#1e1e1e" stroke-width="1.3"/></marker></defs>
+<rect x="60.0" y="70.0" width="210.0" height="90.0" rx="10" fill="#ffec99" stroke="#1e1e1e" stroke-width="2" opacity="1.00"/>
+<rect x="60.0" y="230.0" width="210.0" height="70.0" rx="10" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="2" opacity="1.00"/>
+<rect x="60.0" y="400.0" width="210.0" height="90.0" rx="10" fill="#d0bfff" stroke="#1e1e1e" stroke-width="2" opacity="1.00"/>
+<rect x="60.0" y="560.0" width="210.0" height="90.0" rx="10" fill="#d0bfff" stroke="#1e1e1e" stroke-width="2" opacity="1.00"/>
+<rect x="350.0" y="70.0" width="250.0" height="90.0" rx="10" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="2" opacity="1.00"/>
+<rect x="350.0" y="230.0" width="250.0" height="90.0" rx="10" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="2" opacity="1.00"/>
+<rect x="350.0" y="400.0" width="250.0" height="90.0" rx="10" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="2" opacity="1.00"/>
+<rect x="350.0" y="560.0" width="250.0" height="100.0" rx="10" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="2" opacity="1.00"/>
+<rect x="690.0" y="70.0" width="210.0" height="90.0" rx="10" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="2" opacity="1.00"/>
+<rect x="690.0" y="240.0" width="210.0" height="80.0" rx="10" fill="#d0bfff" stroke="#1e1e1e" stroke-width="2" opacity="1.00"/>
+<rect x="690.0" y="400.0" width="210.0" height="90.0" rx="10" fill="#d0bfff" stroke="#1e1e1e" stroke-width="2" opacity="1.00"/>
+<rect x="350.0" y="720.0" width="280.0" height="100.0" rx="10" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="2" opacity="1.00"/>
+<rect x="700.0" y="720.0" width="230.0" height="100.0" rx="10" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="2" opacity="1.00"/>
+<rect x="350.0" y="860.0" width="280.0" height="60.0" rx="10" fill="#fff5f5" stroke="#1e1e1e" stroke-width="2" opacity="1.00"/>
+<polyline points="270.0,115.0 350.0,115.0" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" opacity="1.00"/>
+<polyline points="397.5,400.0 225.3,300.0" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" opacity="1.00"/>
+<polyline points="165.0,230.0 165.0,160.0" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" opacity="1.00"/>
+<polyline points="475.0,160.0 475.0,230.0" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" opacity="1.00"/>
+<polyline points="475.0,400.0 475.0,320.0" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" opacity="1.00"/>
+<polyline points="475.0,490.0 475.0,560.0" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" opacity="1.00"/>
+<polyline points="350.0,608.0 270.0,606.7" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" opacity="1.00"/>
+<polyline points="523.5,560.0 756.2,320.0" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" opacity="1.00"/>
+<polyline points="572.0,560.0 707.7,490.0" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" opacity="1.00"/>
+<polyline points="381.1,560.0 249.5,490.0" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" opacity="1.00"/>
+<polyline points="479.7,660.0 485.3,720.0" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" opacity="1.00"/>
+<polyline points="630.0,770.0 700.0,770.0" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" opacity="1.00"/>
+<polyline points="270.0,115.0 690.0,115.0" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" opacity="1.00"/>
+<polyline points="774.0,160.0 513.3,720.0" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" opacity="1.00"/>
+<polyline points="490.0,820.0 490.0,860.0" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" opacity="1.00"/>
+<text x="360.0" y="-16.0" font-size="24" fill="#1e1e1e" text-anchor="start" opacity="1.00" style="white-space:pre">Job-Application Automation — High-Level Design</text>
+<text x="360.0" y="5.0" font-size="13" fill="#555" text-anchor="start" opacity="1.00" style="white-space:pre">one shared browser on your home IP · SQLite queue+FSM · phone approval gate · dry-run by default</text>
+<text x="165.0" y="101.0" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">📱 You (phone)</text>
+<text x="165.0" y="121.0" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">same WiFi — approve,</text>
+<text x="165.0" y="141.0" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">tap walls</text>
+<text x="165.0" y="261.0" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">ntfy push</text>
+<text x="165.0" y="281.0" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">(PII-free nudge)</text>
+<text x="165.0" y="431.0" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">Vault (encrypted)</text>
+<text x="165.0" y="451.0" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">scrypt+HMAC, 0600</text>
+<text x="165.0" y="471.0" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">auto-login creds</text>
+<text x="165.0" y="591.0" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">Brain = claude CLI</text>
+<text x="165.0" y="611.0" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">answers the APP form</text>
+<text x="165.0" y="631.0" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">(never login/pwd)</text>
+<text x="475.0" y="101.0" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">Dashboard</text>
+<text x="475.0" y="121.0" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">FastAPI+HTMX, LAN,</text>
+<text x="475.0" y="141.0" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">token auth</text>
+<text x="475.0" y="261.0" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">SQLite JobStore</text>
+<text x="475.0" y="281.0" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">queue · FSM · claims ·</text>
+<text x="475.0" y="301.0" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">audit (WAL)</text>
+<text x="475.0" y="431.0" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">Worker</text>
+<text x="475.0" y="451.0" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">claim → drive →</text>
+<text x="475.0" y="471.0" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">settle (lease)</text>
+<text x="475.0" y="596.0" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">Applicator</text>
+<text x="475.0" y="616.0" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">fill form · wall gate ·</text>
+<text x="475.0" y="636.0" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">review · submit</text>
+<text x="795.0" y="101.0" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">noVNC live pane</text>
+<text x="795.0" y="121.0" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">phone taps the real</text>
+<text x="795.0" y="141.0" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">browser</text>
+<text x="795.0" y="266.0" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">Wall detector</text>
+<text x="795.0" y="286.0" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">captcha/login/2fa/</text>
+<text x="795.0" y="306.0" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">consent → clear</text>
+<text x="795.0" y="431.0" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">Gmail (read-only)</text>
+<text x="795.0" y="451.0" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">verify links + OTP</text>
+<text x="795.0" y="471.0" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">(sender allowlist)</text>
+<text x="490.0" y="756.0" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">Shared Chrome (CDP)</text>
+<text x="490.0" y="776.0" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">headful · home IP ·</text>
+<text x="490.0" y="796.0" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">persistent profile</text>
+<text x="815.0" y="756.0" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">Job sites</text>
+<text x="815.0" y="776.0" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">LinkedIn · Workday ·</text>
+<text x="815.0" y="796.0" font-size="16" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">Lever · Naukri …</text>
+<text x="490.0" y="894.9" font-size="13" fill="#1e1e1e" text-anchor="middle" opacity="1.00" style="white-space:pre">⚠ Egress guard: WARP/VPN OFF → residential IP</text>
+</svg>
