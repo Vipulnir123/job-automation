@@ -45,6 +45,49 @@ code handles the steps a model shouldn't do (logging in, typing passwords, readi
 OTP from your email); and you stay in control of the final submit and anything that
 needs your personal verification.
 
+## Architecture
+
+The system is built in four layers, each with a single responsibility, so a new
+job platform or a new question type can be added without touching the others.
+
+```
+┌─────────────────────────────────────────────────────────────┐
+│  Interfaces      run.py (CLI)        dashboard/ (phone web UI)│   how you drive it
+├─────────────────────────────────────────────────────────────┤
+│  Orchestration   applicator.py · worker.py · fsm.py · gate.py│   runs one application,
+│                  human_loop.py (the approval gate)           │   step by step, with you
+├─────────────────────────────────────────────────────────────┤
+│  Capabilities    brain.py (Claude)   form_filler.py          │   the reusable pieces
+│                  browser.py          vault.py / credentials  │   each job uses
+│                  gmail_otp.py        jobstore.py (SQLite)    │
+├─────────────────────────────────────────────────────────────┤
+│  Adapters        greenhouse · lever · linkedin · naukri ·    │   one module per ATS,
+│                  indeed · workday · oracle · generic         │   all sharing base.py
+└─────────────────────────────────────────────────────────────┘
+```
+
+**Key design decisions**
+
+- **Adapter pattern for platforms.** Every ATS implements the same `base.py`
+  interface (`login`, `open_form`, `next_step`, `submit`), so `applicator.py`
+  drives any site through one code path and adding a platform is one new file.
+- **A trust boundary around the AI.** Claude proposes answers but never receives
+  your password or OTP — `browser.py` types credentials directly and `gmail_otp.py`
+  reads codes over a read-only Gmail scope. A dedicated `test_secret_leak.py`
+  enforces that secrets never reach a prompt or a notification.
+- **Human-in-the-loop by construction.** `gate.py` / `human_loop.py` pause before
+  every submit; sensitive topics (salary, visa, notice, demographics) *always*
+  stop for review, scored by a per-answer confidence + `needs_human` flag.
+- **Login modelled as a state machine.** `fsm.py` + `auth_flow.py` handle the
+  messy reality of multi-step logins, OTP waits, and bot-walls as explicit states
+  rather than tangled conditionals.
+- **Secrets stay out of the repo and out of the model.** An encrypted `vault.py`
+  plus `.env` hold credentials; everything sensitive is gitignored.
+
+**Stack:** Python · Playwright (browser) · Anthropic Claude (answers) ·
+FastAPI + SSE (phone dashboard) · SQLite (job store) · Gmail API (OTP) ·
+pytest (**491 tests**).
+
 ## Setup
 
 ```bash
