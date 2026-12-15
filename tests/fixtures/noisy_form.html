@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Careers — Apply</title></head>
+<body>
+  <!-- site chrome: a job-search bar (type=text, slips the type filter) -->
+  <header>
+    <form role="search">
+      <input type="text" name="q" placeholder="Search for job title or keywords">
+      <input type="text" name="loc" placeholder="Search for location">
+    </form>
+  </header>
+  <nav><input type="text" name="navfind" aria-label="Find a job"></nav>
+
+  <!-- the REAL application form -->
+  <form id="application">
+    <div class="field"><label for="fullname">Full name</label>
+      <input type="text" id="fullname" name="fullname" required></div>
+    <div class="field"><label for="email">Email address</label>
+      <input type="email" id="email" name="email"></div>
+    <div class="field"><label for="noncompete">Any non-compete restrictions?</label>
+      <input type="text" id="noncompete" name="noncompete"></div>
+    <!-- a marketing opt-in that must NOT be surfaced -->
+    <div class="field"><label for="sms">Subscribe to SMS updates</label>
+      <input type="checkbox" id="sms" name="sms_marketing"></div>
+    <button type="submit">Submit application</button>
+  </form>
+
+  <!-- footer job-alert widget -->
+  <footer>
+    <form>
+      <label for="alertfreq">Select how often (in days) to receive an alert</label>
+      <input type="number" id="alertfreq" name="alert_frequency">
+      <input type="email" name="alert_email" placeholder="Email for job alerts">
+    </form>
+  </footer>
+</body></html>

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Radio Exact-Match Form</title>
+</head>
+<body>
+  <form id="application">
+    <!--
+      Options include "No" and "Not applicable". "Not applicable" is placed
+      BEFORE "No" in the DOM so that substring matching (value "No" is a
+      substring of "Not applicable") would wrongly select "Not applicable".
+      Exact normalized matching must still pick the option labelled exactly "No".
+    -->
+    <fieldset>
+      <legend>Do you require visa sponsorship?</legend>
+      <label><input type="radio" name="sponsor" value="yes"> Yes</label>
+      <label><input type="radio" name="sponsor" value="na"> Not applicable</label>
+      <label><input type="radio" name="sponsor" value="no"> No</label>
+    </fieldset>
+    <button type="submit">Submit application</button>
+  </form>
+</body>
+</html>

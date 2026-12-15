@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Apply — dropdowns</title></head>
+<body>
+  <!-- Greenhouse's job-boards UI renders each dropdown as react-select: a
+       role=combobox input that CARRIES the question label, plus a second,
+       label-less value/placeholder input inside the same widget shell. The twin
+       used to surface as an opaque "f24" with no question. Only the labelled
+       combobox should be extracted. -->
+  <form id="application_form">
+    <div class="field">
+      <label for="q_authorized">Are you legally authorized to work in the country where this role is located?</label>
+      <div class="select-shell remix-css-container">
+        <div class="select__control">
+          <div class="select__input-container">
+            <input id="q_authorized" role="combobox" aria-autocomplete="list" type="text">
+          </div>
+        </div>
+        <!-- the label-less twin that must be dropped -->
+        <span class="select-shell"><input type="text" class="select__value" value=""></span>
+      </div>
+    </div>
+
+    <div class="field">
+      <label for="q_source">What is the source of your right to work where this role is listed?</label>
+      <div class="select-shell remix-css-container">
+        <div class="select__control">
+          <div class="select__input-container">
+            <input id="q_source" role="combobox" aria-autocomplete="list" type="text">
+          </div>
+        </div>
+        <span class="select-shell"><input type="text" class="select__value" value=""></span>
+      </div>
+    </div>
+
+    <button type="submit">Submit application</button>
+  </form>
+</body></html>
