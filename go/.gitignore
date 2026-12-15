@@ -1,0 +1,10 @@
+# Built binaries
+/controlplane
+/cmd/controlplane/controlplane
+*.test
+*.out
+
+# Local scratch databases
+*.db
+*.db-shm
+*.db-wal
