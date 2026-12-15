@@ -1,0 +1,99 @@
+{% extends "base.html" %}
+{% block title %}{{ job.title or job.company or ("Job " ~ job.id) }}{% endblock %}
+{% block content %}
+
+<a class="back" href="/">&larr; Back</a>
+
+<section class="section">
+  <span class="badge {{ badge_class(job.status) }}">{{ job.status }}</span>
+  <h1 class="detail-title">{{ job.title or job.company or ("Job " ~ job.id) }}</h1>
+  <p class="jobmeta">{{ job.platform }}</p>
+  <p class="joburl"><a href="{{ job.url }}" rel="noopener noreferrer" target="_blank">{{ job.url }}</a></p>
+</section>
+
+{% if is_review %}
+<section class="section">
+  <h2 class="section-title">Review proposed answers</h2>
+  <form method="post" action="/jobs/{{ job.id }}/resolve">
+    <input type="hidden" name="nonce" value="{{ job.nonce or '' }}">
+    {% for a in answers %}
+    {% set flagged = a.needs_human or ((a.confidence or 0) < 0.6) %}
+    <div class="answer-card {% if flagged %}answer-flagged{% endif %}">
+      <label class="answer-label" for="answer_{{ a.field_id }}">
+        {{ a.label or a.field_id }}
+        {% if flagged %}<span class="flag">needs a look</span>{% endif %}
+        {% if a.confidence is not none %}<span class="conf">conf {{ '%.2f'|format(a.confidence) }}</span>{% endif %}
+        {% if a.edited_by_human %}<span class="edited">edited</span>{% endif %}
+      </label>
+      <input class="answer-input" type="text" id="answer_{{ a.field_id }}"
+             name="answer_{{ a.field_id }}" value="{{ a.value or '' }}">
+    </div>
+    {% else %}
+    <p class="empty">No proposed answers recorded.</p>
+    {% endfor %}
+    <div class="btn-row">
+      <button class="btn btn-primary" type="submit" name="action" value="approve">Approve &amp; Submit</button>
+      <button class="btn btn-danger" type="submit" name="action" value="cancel">Cancel</button>
+    </div>
+  </form>
+</section>
+{% elif is_wall or is_verify %}
+<section class="section">
+  <h2 class="section-title">{% if is_verify %}Did it submit?{% elif is_auth_confirm %}Approve auto sign-in action{% else %}Clear this wall{% endif %}</h2>
+  {% if is_auth_confirm %}
+    {# host + email + action are carried in wait_prompt; a password is NEVER put there or shown here. #}
+    <p class="authmeta">{{ job.wait_reason or 'auth' }}</p>
+  {% endif %}
+  {% if job.wait_prompt %}<p class="prompt">{{ job.wait_prompt }}</p>{% endif %}
+  {% if is_wall and NOVNC_URL %}
+    <p class="hint">Tap through the wall in the live browser below, then press Done.</p>
+    <iframe class="live" src="{{ NOVNC_URL }}" title="Live browser"
+            allow="clipboard-read; clipboard-write"></iframe>
+  {% elif is_wall %}
+    <p class="hint">Live view is off. Clear this in the Chrome window on the PC, then press Done.</p>
+  {% endif %}
+  {% if job.screenshot %}
+    <img class="shot" src="/shot/{{ job.id }}" alt="Screenshot of the wall">
+  {% elif is_wall and not NOVNC_URL %}
+    <p class="hint muted">(No screenshot was captured for this wall.)</p>
+  {% endif %}
+  {% if is_verify %}
+    <form method="post" action="/jobs/{{ job.id }}/resolve" class="btn-row">
+      <input type="hidden" name="nonce" value="{{ job.nonce or '' }}">
+      <button class="btn btn-primary" type="submit" name="action" value="confirm_sent">It submitted</button>
+      <button class="btn btn-warn" type="submit" name="action" value="retry">Retry</button>
+    </form>
+  {% elif is_auth_confirm %}
+    <form method="post" action="/jobs/{{ job.id }}/resolve" class="btn-row">
+      <input type="hidden" name="nonce" value="{{ job.nonce or '' }}">
+      <button class="btn btn-primary btn-big" type="submit" name="action" value="approve">Approve</button>
+      <button class="btn btn-danger" type="submit" name="action" value="decline">Decline</button>
+    </form>
+  {% else %}
+    <form method="post" action="/jobs/{{ job.id }}/resolve" class="btn-row">
+      <input type="hidden" name="nonce" value="{{ job.nonce or '' }}">
+      <button class="btn btn-primary btn-big" type="submit" name="action" value="done">Done &mdash; I cleared it</button>
+      <button class="btn btn-danger" type="submit" name="action" value="cancel">Skip this job</button>
+    </form>
+  {% endif %}
+</section>
+{% endif %}
+
+<section class="section">
+  <h2 class="section-title">Timeline</h2>
+  {% if events %}
+    <ol class="timeline">
+      {% for e in events %}
+      <li class="tl-item">
+        <span class="tl-event">{{ e.event }}</span>
+        <span class="tl-flow">{{ e.from_st or '&middot;' | safe }} &rarr; {{ e.to_st or '&middot;' | safe }}</span>
+        <span class="tl-actor">{{ e.actor }}</span>
+      </li>
+      {% endfor %}
+    </ol>
+  {% else %}
+    <p class="empty">No events yet.</p>
+  {% endif %}
+</section>
+
+{% endblock %}

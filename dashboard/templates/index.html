@@ -1,0 +1,62 @@
+{% extends "base.html" %}
+{% block title %}Job Dashboard{% endblock %}
+{% block content %}
+
+<section class="section">
+  <h2 class="section-title">Needs you
+    {% if needs_you %}<span class="count count-alert">{{ needs_you|length }}</span>{% endif %}
+  </h2>
+  {% if needs_you %}
+    <ul class="joblist">
+      {% for job in needs_you %}
+      <li class="jobcard jobcard-alert">
+        <a class="jobcard-link" href="/jobs/{{ job.id }}">
+          <span class="badge {{ badge_class(job.status) }}">{{ job.status }}</span>
+          <span class="jobtitle">{{ job.title or job.company or job.url }}</span>
+          <span class="jobmeta">{{ job.platform }}{% if job.wait_reason %} &middot; {{ job.wait_reason }}{% endif %}</span>
+        </a>
+      </li>
+      {% endfor %}
+    </ul>
+  {% else %}
+    <p class="empty">Nothing waiting on you right now.</p>
+  {% endif %}
+</section>
+
+<section class="section">
+  <h2 class="section-title">Queue</h2>
+  {% if rest %}
+    <ul class="joblist">
+      {% for job in rest %}
+      <li class="jobcard">
+        <a class="jobcard-link" href="/jobs/{{ job.id }}">
+          <span class="badge {{ badge_class(job.status) }}">{{ job.status }}</span>
+          <span class="jobtitle">{{ job.title or job.company or job.url }}</span>
+          <span class="jobmeta">{{ job.platform }}</span>
+        </a>
+      </li>
+      {% endfor %}
+    </ul>
+  {% else %}
+    <p class="empty">No jobs yet. Add one below.</p>
+  {% endif %}
+</section>
+
+<section class="section">
+  <h2 class="section-title">Add job URL</h2>
+  <form class="addform" method="post" action="/jobs">
+    <input class="url-input" type="url" name="url" inputmode="url"
+           autocomplete="off" placeholder="https://&hellip; paste a job link" required>
+    <button class="btn btn-primary" type="submit">Add to queue</button>
+  </form>
+
+  <form class="clearform" method="post" action="/clear" style="margin-top:14px;"
+        onsubmit="return confirm('Clear ALL jobs from the queue? This removes every job and its history so a link can be re-added and re-processed. This cannot be undone.');">
+    <button class="btn" type="submit"
+            style="background:#b42318;border-color:#b42318;color:#fff;">
+      Clear all jobs
+    </button>
+  </form>
+</section>
+
+{% endblock %}
